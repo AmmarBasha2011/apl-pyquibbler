@@ -1,0 +1,20 @@
+{
+  "name": "pyquibbler",
+  "package": "pyquibbler",
+  "version": "1.0.0",
+  "title": "مكتبة pyquibbler للغة APL",
+  "description": "مكتبة pyquibbler للغة APL. كلمات عربية للغة APL تلف حزمة pyquibbler.",
+  "entry": "pyquibbler_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyquibbler"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyquibbler"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyquibbler"
+}
