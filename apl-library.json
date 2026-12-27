@@ -3,12 +3,13 @@
   "package": "pyquibbler",
   "version": "1.0.0",
   "title": "مكتبة pyquibbler للغة APL",
-  "description": "مكتبة pyquibbler للغة APL. كلمات عربية للغة APL تلف حزمة pyquibbler.",
+  "description": "مكتبة pyquibbler للغة APL. كلمات عربية للغة APL تلف حزمة pyquibbler. prometheus_client (~66 KB) is ours, not upstream's: the distribution's own metadata does not declare it and the import names it.",
   "entry": "pyquibbler_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
   "requires": [
-    "pyquibbler"
+    "pyquibbler",
+    "prometheus_client"
   ],
   "libraries": [],
   "keywords": [
